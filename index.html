@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofolio | Landing Page</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#f97316'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans text-gray-700">
+
+<!-- ===== HEADER ===== -->
+<header class="fixed w-full bg-white shadow z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-bold text-primary">MyPortfolio</h1>
+    <nav class="space-x-4 hidden md:block">
+      <a href="#home" class="hover:text-primary">Home</a>
+      <a href="#about" class="hover:text-primary">About</a>
+      <a href="#services" class="hover:text-primary">Services</a>
+      <a href="#contact" class="hover:text-primary">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HOME ===== -->
+<section id="home" class="h-screen bg-cover bg-center flex items-center"
+  style="background-image:url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d');">
+  <div class="bg-black/60 w-full h-full flex items-center">
+    <div class="max-w-7xl mx-auto px-6 text-white">
+      <h2 class="text-5xl font-bold mb-4">Professional Web Developer</h2>
+      <p class="mb-6 text-lg">Membangun website modern, cepat, dan profesional.</p>
+      <a href="#contact" class="bg-primary px-6 py-3 rounded text-white hover:bg-orange-600">
+        Hire Me
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="py-20 max-w-7xl mx-auto px-6">
+  <h2 class="text-3xl font-bold text-center mb-10">About Me</h2>
+  <div class="grid md:grid-cols-2 gap-8 items-center">
+    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c" class="rounded-lg">
+    <p>
+      Saya adalah web developer yang berfokus pada pengembangan website modern
+      menggunakan teknologi terbaru untuk menghasilkan tampilan profesional dan responsif.
+    </p>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" class="py-20 bg-gray-100">
+  <h2 class="text-3xl font-bold text-center mb-10">Services</h2>
+  <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-6 px-6">
+    <div class="bg-white p-6 rounded shadow text-center">
+      <h3 class="font-bold text-xl mb-2">Web Design</h3>
+      <p>Desain modern dan profesional.</p>
+    </div>
+    <div class="bg-white p-6 rounded shadow text-center">
+      <h3 class="font-bold text-xl mb-2">Web Development</h3>
+      <p>Website cepat dan responsif.</p>
+    </div>
+    <div class="bg-white p-6 rounded shadow text-center">
+      <h3 class="font-bold text-xl mb-2">SEO Optimization</h3>
+      <p>Meningkatkan visibilitas website.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section id="features" class="py-20 max-w-7xl mx-auto px-6">
+  <h2 class="text-3xl font-bold text-center mb-10">Features</h2>
+  <div class="grid md:grid-cols-4 gap-6">
+    <div class="p-4 border rounded">Fast</div>
+    <div class="p-4 border rounded">Responsive</div>
+    <div class="p-4 border rounded">Secure</div>
+    <div class="p-4 border rounded">Modern UI</div>
+  </div>
+</section>
+
+<!-- ===== PROJECT ===== -->
+<section id="project" class="py-20 bg-gray-100">
+  <h2 class="text-3xl font-bold text-center mb-10">Projects</h2>
+  <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-6 px-6">
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="rounded">
+    <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231" class="rounded">
+    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" class="rounded">
+  </div>
+</section>
+
+<!-- ===== TEAM ===== -->
+<section id="team" class="py-20 max-w-7xl mx-auto px-6">
+  <h2 class="text-3xl font-bold text-center mb-10">Team</h2>
+  <div class="grid md:grid-cols-3 gap-6 text-center">
+    <div>
+      <img src="https://randomuser.me/api/portraits/men/32.jpg" class="mx-auto rounded-full mb-3">
+      <h3 class="font-bold">John Doe</h3>
+    </div>
+    <div>
+      <img src="https://randomuser.me/api/portraits/women/45.jpg" class="mx-auto rounded-full mb-3">
+      <h3 class="font-bold">Jane Smith</h3>
+    </div>
+    <div>
+      <img src="https://randomuser.me/api/portraits/men/76.jpg" class="mx-auto rounded-full mb-3">
+      <h3 class="font-bold">Alex</h3>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICING ===== -->
+<section id="pricing" class="py-20 bg-gray-100">
+  <h2 class="text-3xl font-bold text-center mb-10">Pricing</h2>
+  <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-6 px-6">
+    <div class="bg-white p-6 rounded shadow text-center">
+      <h3 class="font-bold">Basic</h3>
+      <p class="text-primary text-2xl">$99</p>
+    </div>
+    <div class="bg-white p-6 rounded shadow text-center border-2 border-primary">
+      <h3 class="font-bold">Pro</h3>
+      <p class="text-primary text-2xl">$199</p>
+    </div>
+    <div class="bg-white p-6 rounded shadow text-center">
+      <h3 class="font-bold">Premium</h3>
+      <p class="text-primary text-2xl">$299</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIAL ===== -->
+<section id="testimonials" class="py-20 max-w-7xl mx-auto px-6 text-center">
+  <h2 class="text-3xl font-bold mb-10">Testimonials</h2>
+  <p>"Pelayanan sangat profesional dan hasil memuaskan."</p>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq" class="py-20 bg-gray-100 px-6">
+  <h2 class="text-3xl font-bold text-center mb-10">FAQ</h2>
+  <div class="max-w-3xl mx-auto space-y-4">
+    <p><b>Q:</b> Berapa lama pengerjaan?</p>
+    <p><b>A:</b> Sekitar 7–14 hari.</p>
+  </div>
+</section>
+
+<!-- ===== BLOG ===== -->
+<section id="blog" class="py-20 max-w-7xl mx-auto px-6">
+  <h2 class="text-3xl font-bold text-center mb-10">Blog</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="border p-4 rounded">Tips Web Design</div>
+    <div class="border p-4 rounded">Belajar Tailwind</div>
+    <div class="border p-4 rounded">JavaScript Modern</div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="py-20 bg-gray-100 px-6">
+  <h2 class="text-3xl font-bold text-center mb-10">Contact</h2>
+  <form class="max-w-xl mx-auto space-y-4">
+    <input type="text" placeholder="Nama" class="w-full p-3 border rounded">
+    <input type="email" placeholder="Email" class="w-full p-3 border rounded">
+    <textarea placeholder="Pesan" class="w-full p-3 border rounded"></textarea>
+    <button class="bg-primary text-white px-6 py-3 rounded w-full">Kirim</button>
+  </form>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-black text-white text-center py-6">
+  © 2025 MyPortfolio. All Rights Reserved.
+</footer>
+
+<!-- ===== SCROLL TO TOP BUTTON ===== -->
+<button id="toTop" class="hidden fixed bottom-5 right-5 bg-primary text-white px-4 py-2 rounded-full">
+  ↑
+</button>
+
+<script>
+  const btn = document.getElementById('toTop');
+  window.onscroll = () => {
+    btn.classList.toggle('hidden', window.scrollY < 300);
+  };
+  btn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+</script>
+
+</body>
+</html>
